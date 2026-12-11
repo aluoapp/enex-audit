@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "enex-audit"
+version = "0.1.0"
+description = "Streaming zero-dependency CLI to audit Evernote .enex backups, verify attachments, pre-check Obsidian/UpNote/Apple Notes migrations, extract tasks, and split large exports."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "aluo.app", email = "support@aluo.app" }]
+keywords = ["evernote", "enex", "yinxiang", "backup", "obsidian", "upnote", "apple-notes", "markdown"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: System :: Archiving :: Backup",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://evernote-backup.aluo.app/enex-migration-checker/"
+Documentation = "https://evernote-backup.aluo.app/tools/"
+Repository = "https://github.com/aluoapp/enex-audit"
+Issues = "https://github.com/aluoapp/enex-audit/issues"
+
+[project.scripts]
+enex-audit = "enex_audit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["enex_audit*"]
