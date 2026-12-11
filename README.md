@@ -1,6 +1,7 @@
 # enex-audit
 
-[![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](#installation)
+[![PyPI version](https://img.shields.io/pypi/v/enex-audit.svg)](https://pypi.org/project/enex-audit/)
+[![Python versions](https://img.shields.io/pypi/pyversions/enex-audit.svg)](https://pypi.org/project/enex-audit/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-stdlib%20only-brightgreen.svg)](#installation)
 
@@ -29,14 +30,12 @@ Evernote `.enex` exports often look fine until you import them weeks later—aft
 Requires Python 3.9+. Zero third-party runtime dependencies.
 
 ```bash
-# Install directly from GitHub via pipx or uv
-pipx install git+https://github.com/aluoapp/enex-audit.git
+# Recommended: isolated install via pipx or uv
+pipx install enex-audit
 # or
-uv tool install git+https://github.com/aluoapp/enex-audit.git
-# or from a local clone
-git clone https://github.com/aluoapp/enex-audit.git
-cd enex-audit
-pip install .
+uv tool install enex-audit
+# or
+pip install enex-audit
 ```
 
 ---

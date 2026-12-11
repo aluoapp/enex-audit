@@ -18,7 +18,8 @@
 需要 Python 3.9+（纯标准库，无需安装任何第三方包）：
 
 ```bash
-pipx install git+https://github.com/aluoapp/enex-audit.git
+pipx install enex-audit
+# 或 pip install enex-audit
 
 # 检查整个导出目录
 enex-audit check ./exports/

@@ -17,7 +17,8 @@
 ### インストール＆実行
 
 ```bash
-pipx install git+https://github.com/aluoapp/enex-audit.git
+pipx install enex-audit
+# または pip install enex-audit
 
 enex-audit check ./exports/ --target apple-notes
 enex-audit split ./AllNotes.enex --max-mb 100 --out ./split_enex/
